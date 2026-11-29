@@ -1,0 +1,30 @@
+SOA ONLINE EXAM - REVIEW 3 PACKAGE
+
+This package contains the six Spring Boot services and the Postman collection.
+
+IMPORTANT VERIFICATION STATUS
+- Unit test source files are included for Auth, Exam, Question, Submission, and Evaluation services.
+- Existing context-load test files are retained for API Gateway and Eureka.
+- Integration tests and Contract tests are NOT included as completed implementations in this package. Do not claim these are complete during review unless you implement and run them.
+- This package has not been executed against your local MySQL/Eureka setup in this environment. Run Maven tests locally before presenting test pass results.
+- Load balancing must be demonstrated in your own running setup (two EXAM-SERVICE instances registered in Eureka and gateway routing through lb://EXAM-SERVICE). This ZIP does not certify runtime load balancing.
+
+HOW TO OPEN
+1. Extract this ZIP.
+2. Import each service folder into Spring Tool Suite as an Existing Maven Project.
+3. Use Java 21 (as configured in your project environment).
+4. Maven > Update Project for each service.
+5. Run each service's tests with: mvnw.cmd test (Windows), from that service folder.
+6. Import the included Postman collection using Postman > Import > Files.
+
+SERVICE FOLDERS
+- eureka-server
+- api-gateway
+- auth-service
+- exam-service
+- submission-service
+- evaluation-service
+
+POSTMAN
+Collection file: SOA Online Exam - Backend API (matches current controllers).postman_collection.json
+Use your existing local tokens and IDs. Do not share JWT tokens or passwords in screenshots or public repositories.
